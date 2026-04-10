@@ -1,0 +1,18 @@
+<!--
+Source - https://stackoverflow.com/a/20317775
+Posted by Donvino, modified by community. See post 'Timeline' for change history
+Retrieved 2026-04-10, License - CC BY-SA 4.0
+-->
+
+#content {
+    display: table;
+}
+
+#pageFooter {
+    display: table-footer-group;
+}
+
+#pageFooter:after {
+    counter-increment: page;
+    content: counter(page);
+}
